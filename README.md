@@ -79,7 +79,8 @@ economia-governos-brasil/
 ├── notebooks/
 │   ├── apoio.py            funções comuns a todos os notebooks
 │   ├── 00_comece_aqui.ipynb
-│   └── 01 a 08             um notebook por base
+│   ├── 01 a 08             um notebook por base
+│   └── 90                  inventário e análise preliminar
 ├── dados/
 │   ├── brutos/             dados como vieram da fonte (não vão para o GitHub)
 │   └── tratados/           tabelas limpas e dicionario_dados.csv
@@ -101,6 +102,9 @@ Todos seguem o mesmo roteiro: **capturar, conhecer, limpar, conferir, visualizar
 | 06 Juros, câmbio e dívida | Banco Central, SGS 4189, 3698 e 13762 | 2002 a 2025, mensal | `juros_cambio_divida.csv` |
 | 07 População | IBGE, Sidra 6579 | 2002 a 2025, anual, por município | `populacao_municipios.csv` |
 | 08 PIB dos municípios | IBGE, Sidra 5938 | 2002 a 2023, anual, por município | `pib_municipios.csv` |
+| 90 Inventário e análise preliminar | Resultados dos notebooks 01 a 05 | 2002 a 2025 | `placar_preliminar.csv` |
+
+O notebook 90 reúne os resultados dos anteriores. Rode-o por último.
 
 ## Como comparamos os governos
 
@@ -208,6 +212,13 @@ O final `_bm` indica Banco Mundial. As linhas em dólar usam paridade de poder d
 | `pib_nominal` | PIB em R$ da época |
 | `pib_real` | PIB em R$ de 2023, corrigido pelo IPCA médio (aproximação) |
 | `pib_real_por_habitante` | `pib_real` dividido pela população |
+
+**placar_preliminar.csv**
+
+| Coluna | Descrição |
+| --- | --- |
+| `indicador`, `governo` | Indicador e período de governo |
+| `resultado` | Situação (melhorou, piorou, estável ou sem dado) e variação |
 
 </details>
 
